@@ -107,7 +107,6 @@ const Footer = () => {
             <h3 className="footer-heading">Our Address</h3>
             <ul className="footer-list">
               <li>NexaGrowth Africa</li>
-              <li>P.O Box TB92</li>
               <li>16 Coquette Street</li>
               <li>Madina New Road</li>
               <li>Accra, Ghana</li>

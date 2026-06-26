@@ -89,12 +89,12 @@ export default function ContactSection() {
           </div>
           <div className="contact-info">
             <FaMapMarkerAlt className="icon" />
-            <span>107 Gye Nyame ST.</span>
+            <span>16 Coquette Street</span>
           </div>
           <div className="contact-info">
             <LuMailbox className="icon" />
             <span>
-              P.O box TB 92, Taifa, Burkina
+              Madina New Road
               <br /> Accra, Ghana
             </span>
           </div>
