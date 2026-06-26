@@ -1,0 +1,94 @@
+/* AboutSection.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.Partners-about-section {
+  background-color: #06bf69c9;
+  color: #fff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.Partners-about-container {
+  max-width: 960px;
+  width: 100%;
+  padding-top: 3rem;
+}
+
+.Partners-about-subtitle {
+  letter-spacing: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.Partners-about-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.Partners-about-divider {
+  width: 60px;
+  height: 2px;
+  background-color: #fff;
+  margin: 0 auto 20px;
+  border: none;
+}
+
+.Partners-about-description {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.Partners-stats-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Partners-stat-card {
+  flex: 1 1 150px;
+  min-width: 120px;
+  text-align: center;
+  border: 2px solid #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.Partners-stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.Partners-stat-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .Partners-about-title {
+    font-size: 36px;
+  }
+
+  .Partners-stat-value {
+    font-size: 28px;
+  }
+
+  .Partners-about-description {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,102 @@
+/* SaharaAccelerator.css */
+
+.sahara-section {
+  font-family: "Poppins", sans-serif;
+  padding: 3rem 1.5rem;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.sahara-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about-btn {
+  background-color: #00dd59;
+  color: white;
+  padding: 0.4rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.Nexa-section-title {
+  font-size: 2rem;
+  color: #00dd59;
+  font-weight: 600;
+}
+
+.sahara-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sahara-image-container {
+  flex: 1 1 400px;
+  max-width: 500px;
+}
+
+.sahara-image {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sahara-text {
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+.intro-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.sub-intro {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #666;
+}
+
+.mission-vision {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.mv-title {
+  font-size: 1.3rem;
+  color: #00dd59;
+  margin-bottom: 0.5rem;
+}
+
+.mv-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sahara-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Nexa-section-title {
+    font-size: 1.7rem;
+  }
+
+  .mv-title {
+    font-size: 1.2rem;
+  }
+}

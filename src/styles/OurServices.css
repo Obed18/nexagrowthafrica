@@ -1,0 +1,75 @@
+.Ourservices-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  width: 100%;
+}
+
+.Ourservice-card {
+  flex: 1 1 200px;
+  border-radius: 1rem;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.Ourservice-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+.Ourservice-card p {
+  color: #333;
+  line-height: 1.7;
+  font-family: "Poppins", sans-serif;
+  white-space: pre-line;
+}
+.service-icon {
+  display: flex;
+  justify-content: center;
+  color: #01de10;
+  border-radius: 50%;
+}
+.Services-icons {
+  font-size: 3rem;
+}
+@media screen and (max-width: 768px) {
+  .Ourservices-container {
+    flex-direction: column;
+  }
+}
+
+.Ourservices-carousel {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  overflow: hidden;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.Ourservice-card {
+  flex: 1 1 calc(33.33% - 2rem);
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .Ourservice-card {
+    flex: 1 1 100%;
+  }
+}

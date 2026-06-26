@@ -1,0 +1,78 @@
+/* OurSolutions.css */
+.Our-solutions-section {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #f9f9f9;
+}
+
+.our-solutions-btn {
+  background-color: #00dd59;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.our-solutions-btn:hover {
+  background-color: #c7371e;
+}
+
+.Our-solutions-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.Our-solution-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.solution-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.Our-solutions-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Our-solution-card h3 {
+  color: #00dd59;
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.Our-learn-more-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid #00dd59;
+  border-radius: 6px;
+  color: #00dd59;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.learn-more-btn:hover {
+  background-color: #e53e3e;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .solutions-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
+.content-check-icon {
+  color: #01de10;
+}
+
+.no-jobs-message {
+  font-size: 1.1rem;
+  text-align: center;
+  color: #666;
+  padding: 2rem 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.content-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 2rem 0 0.5rem;
+}
+
+.services-list {
+  padding-top: 1.5rem;
+  line-height: 2;
+}
+
+.cta-box {
+  border: 2px solid #01de10;
+  border-radius: 1rem;
+  padding: 2rem;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+.cta-head {
+  color: #01de10;
+  padding-bottom: 1rem;
+}
+.cta-text {
+  padding-bottom: 1rem;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+.cta-button {
+  background-color: #01de10;
+  padding: 1rem;
+  border-radius: 1rem;
+  color: white;
+  font-weight: 700;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .cta-button {
+    font-size: 1rem;
+  }
+  .cta-text {
+    font-size: 1.2rem;
+  }
+}

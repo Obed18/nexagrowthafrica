@@ -1,0 +1,107 @@
+:root {
+  --primary-color: #01de10;
+  --dark-gray: #333333;
+  --light-gray: #f7f7f7;
+  --accent-color: #00c97d;
+  --text-color: #333;
+}
+
+.what-we-do-section {
+  padding: 5rem 1rem;
+  background: linear-gradient(to bottom right, #ffffff, #f0fdf4);
+  color: var(--text-color);
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-subtitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #01de10;
+  text-transform: uppercase;
+  margin: 2rem 0 0.5rem;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+.tag-line {
+  font-size: 1rem;
+  text-transform: none;
+  color: var(--dark-gray);
+}
+
+.Paragraph {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.what-we-do-content {
+  margin-top: 3rem;
+}
+
+.elevate-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.elevate-service-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.elevate-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.elevate-service-card-h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--dark-gray);
+}
+
+/* Responsive Typography */
+@media screen and (max-width: 768px) {
+  .what-we-do-section {
+    padding: 3rem 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .Paragraph {
+    font-size: 0.95rem;
+  }
+}
+
+/* src/styles/Accordion.css */
+.accordion-item {
+  border-bottom: 1px solid #ccc;
+  padding: 1rem 0;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.accordion-icon {
+  margin-left: 1rem;
+}
+
+.accordion-content {
+  margin-top: 1rem;
+}

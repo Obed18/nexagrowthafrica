@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .blog-navbar {
+    width: 100%;
+    padding: 1rem 2rem;
+    transition: background-color 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+    padding-left: 9rem;
+    padding-right: 9rem;
+    background-color: black;
+  }
+  
+  .navbar.scrolled {
+    background-color: black;
+  }
+  
+  .logo {
+    height: 65px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: white;
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links li a:hover::after {
+    width: 100%;
+  }
+  
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 2rem;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    white-space: nowrap; /* Prevent line breaks */
+    min-width: max-content;
+  }
+  
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+  
+  .dropdown-menu a {
+    display: block;
+    padding: 0.5rem 0;
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  
+  .mobile-menu-icon {
+    display: none;
+    color: white;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+    .mobile-menu-icon {
+      display: block;
+    }
+  }
+  
+  .mobile-menu-icon {
+    display: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+  }
+  
+  /* Mobile Sidebar */
+  .mobile-sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background-color: #000;
+    padding: 2rem 1.5rem;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .mobile-sidebar.open {
+    right: 0;
+  }
+  
+  .mobile-sidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .mobile-sidebar ul li {
+    margin-bottom: 1rem;
+  }
+  
+  .mobile-sidebar ul li a,
+  .mobile-sidebar ul li span {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+  }
+  
+  .mobile-sidebar ul li ul {
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+  }
+  
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+  
+    .mobile-menu-icon {
+      display: block;
+    }
+    .dropdown-menu {
+      position: static;
+    }
+    .blog-navbar {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  
+  /* Overlay background when sidebar is open */
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    z-index: 999;
+  }
+  
+  /* Close Icon in Sidebar */
+  .sidebar-close-icon {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+  }
+  
+  .dropdown-menu {
+    display: none;
+    /* your existing styles */
+  }
+  
+  .dropdown.open .dropdown-menu {
+    display: block;
+  }
+  

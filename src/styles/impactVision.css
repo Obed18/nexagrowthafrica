@@ -1,0 +1,100 @@
+/* styles/impactVision.css */
+.impact-section {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #e6fff0, #f0fff9);
+  padding: 4rem 2rem;
+  border-radius: 1rem;
+  margin: 2rem;
+}
+
+.impact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-text {
+  flex: 1 1 500px;
+}
+
+.impact-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.impact-text p {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.impact-text ul {
+  margin-top: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.impact-point {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.impact-point::before {
+  content: "✔️";
+  color: #00e500;
+  margin-right: 0.5rem;
+}
+
+.impact-progress {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-ring {
+  position: relative;
+  width: 180px;
+  height: 180px;
+}
+
+.progress-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.progress-center h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.progress-center p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .impact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

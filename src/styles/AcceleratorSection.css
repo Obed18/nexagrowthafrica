@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.accelerator-container {
+  display: flex;
+  flex-direction: row;
+  padding: 1rem;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.accelerator-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.title-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-circle {
+  background-color: #d9f8e8;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin: 0;
+  text-align: left;
+}
+
+.description {
+  font-size: 16px;
+  margin: 16px 0;
+  color: #555;
+  text-align: left;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.features li {
+  margin-bottom: 10px;
+  color: #2c2c2c;
+  font-size: 15px;
+  text-align: left;
+}
+.learn-div {
+  justify-content: flex-start;
+  display: flex;
+}
+
+.learn-more-btn {
+  background-color: #00d200;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  transition: background 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #00b800;
+}
+
+.accelerator-image-wrapper {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.accelerator-image {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}

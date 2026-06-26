@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.target-markets-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.target-markets-section h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.highlight {
+  color: #00e600;
+}
+
+.subheading {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  color: #555;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 2rem;
+}
+
+.marketing-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.marketing-card.active {
+  border: 2px solid #00e600;
+  color: #000;
+  box-shadow: 0 4px 25px rgba(0, 230, 0, 0.3);
+}
+
+.marketing-card .icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.marketing-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.details p {
+  margin-bottom: 1rem;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.stat-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  text-align: center;
+  flex: 1 1 30%;
+  color: #484948;
+}
+
+.stat-box strong {
+  font-size: 1.2rem;
+  display: block;
+  color: #00e600;
+}
+
+@media (max-width: 600px) {
+  .stats {
+    flex-direction: column;
+  }
+
+  .stat-box {
+    width: 100%;
+  }
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}

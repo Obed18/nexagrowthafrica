@@ -1,0 +1,82 @@
+/* File: src/components/ApproachSection.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.approach-section {
+  padding: 4rem 2rem;
+  background: #f7f7f7;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.approach-button {
+  background-color:  #00dd59;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.approach-intro h2 {
+  font-size: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  color: #333;
+}
+
+.approach-highlight {
+  color:  #00dd59;
+  font-weight: 600;
+}
+
+.approach-cards-container {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.approach-card {
+  background: white;
+  padding: 1.8rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-5px);
+}
+
+.approach-card .icon {
+  font-size: 1.8rem;
+  color:  #00dd59;
+  margin-bottom: 0.8rem;
+}
+
+.approach-card .approach-title {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}

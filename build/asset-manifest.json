@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0cba3b3d.css",
+    "main.js": "/static/js/main.54fbef76.js",
+    "static/media/Office.png": "/static/media/Office.074d4752aff359601bdf.png",
+    "static/media/eimg.jpg": "/static/media/eimg.9a62ea2c14d5ec482d6d.jpg",
+    "static/media/aimg.jpg": "/static/media/aimg.aa8ebcbf106c8130b0db.jpg",
+    "static/media/pimg.jpg": "/static/media/pimg.d7739d9aadb8a4c145f8.jpg",
+    "index.html": "/index.html",
+    "main.0cba3b3d.css.map": "/static/css/main.0cba3b3d.css.map",
+    "main.54fbef76.js.map": "/static/js/main.54fbef76.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0cba3b3d.css",
+    "static/js/main.54fbef76.js"
+  ]
+}

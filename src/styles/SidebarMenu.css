@@ -1,0 +1,35 @@
+/* SidebarMenu.css */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-family: "Poppins", sans-serif;
+}
+
+.menu-item {
+  background-color: #f7f8fa;
+  padding: 1.2rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.menu-item:hover {
+  background-color: #eaeaea;
+}
+
+.chevron-icon {
+  font-size: 1.2rem;
+}
+
+.menu-item.active {
+  font-weight: bold;
+  color: white;
+  background-color: #00dd59;
+}

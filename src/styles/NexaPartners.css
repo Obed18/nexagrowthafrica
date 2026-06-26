@@ -1,0 +1,143 @@
+/* NexaPartners.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.nexa-partners-section {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 1.5rem;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 900px) {
+  .nexa-partners-section {
+    flex-direction: row;
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .nexa-partners-section {
+    width: 100%;
+  }
+}
+
+.nexa-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.nexa-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.icon-circle {
+  background: #e7fdee;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-icon {
+  color: #01de10;
+  font-size: 1.75rem;
+}
+
+.nexa-header h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.nexa-description {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.nexa-points {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.nexa-point {
+  display: flex;
+  align-items: first baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: #333;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.check-icon {
+  color: #01de10;
+  font-size: 1rem;
+}
+.learn-div {
+  justify-content: flex-start;
+  display: flex;
+}
+
+.learn-more-btn {
+  background-color: #01de10;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #00c40f;
+}
+
+.nexa-image-wrapper {
+  position: relative;
+  flex: 1;
+  max-width: 550px;
+}
+
+.nexa-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  display: block;
+}
+
+.image-shadow {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  background-color: #d5ffe3;
+  border-radius: 16px;
+  z-index: -1;
+  filter: blur(12px);
+  opacity: 0.4;
+}

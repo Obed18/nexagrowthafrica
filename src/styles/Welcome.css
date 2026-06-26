@@ -1,0 +1,100 @@
+.Welcome-section {
+  padding: 2rem;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.Welcome-container {
+  width: 50%;
+  text-align: left;
+}
+.Welcome-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.Welcome-image {
+  position: relative;
+  z-index: 2;
+  width: 500px;
+}
+
+.Welcome-image img {
+  height: 550px;
+  width: 100%;
+  border-radius: 2rem;
+  object-fit: cover;
+}
+
+.Welcome-image-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  height: 100%;
+  width: 100%;
+  border: 5px solid #00dd59;
+  border-radius: 2rem;
+  z-index: 1;
+}
+
+.Welcome-subtitle {
+  color: #00dd59;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.Welcome-heading {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #3d2b2b;
+  line-height: 1.2;
+}
+
+.Welcome-heading .light {
+  font-weight: 300;
+  color: #5a3c3c;
+}
+
+.Welcome-description {
+  font-size: 17px;
+  color: #5a3c3c;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.Welcome-description strong {
+  font-weight: 700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .Welcome-section {
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .Welcome-heading {
+    font-size: 28px;
+  }
+
+  .Welcome-description {
+    font-size: 16px;
+  }
+  .Welcome-container {
+    width: 100%;
+  }
+  .Welcome-image {
+    width: 100%;
+  }
+  .Welcome-image img {
+    height: 400px;
+    border-radius: 2rem;
+  }
+}

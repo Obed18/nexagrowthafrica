@@ -1,0 +1,68 @@
+/* ImpactSection.css */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+.Accelerator-impact-section {
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f3f3;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.Accelerator-impact-button {
+  background-color: #00dd59;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.Accelerator-impact-button:hover {
+  background-color: #00dd59;
+}
+
+.Accelerator-impact-heading {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2.5rem;
+  color: #1d1d1d;
+}
+
+.Accelerator-impact-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  justify-items: center;
+}
+
+.Accelerator-impact-card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 250px;
+}
+
+.Accelerator-icon-box {
+  font-size: 2rem;
+  background-color: #00dd59;
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.Accelerator-stat-number {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #00dd59;
+}
+
+.Accelerator-stat-label {
+  font-size: 0.95rem;
+  color: #555;
+}

@@ -1,0 +1,88 @@
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    .careers-section {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    height: 80vh;
+    background: linear-gradient(135deg, #00dd59, #7c8981);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    }
+
+    .title .highlight {
+    color: #00dd59;
+    }
+
+    .description {
+    max-width: 750px;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    }
+
+    .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    }
+
+    .primary-btn {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    background: linear-gradient(90deg,#00dd59, #00c6ff);
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    }
+
+    .primary-btn:hover {
+    transform: scale(1.05);
+    }
+
+    .secondary-btn {
+    padding: 14px 28px;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    }
+
+    .secondary-btn:hover {
+    transform: scale(1.05);
+    }
+
+    /* Responsive Design */
+    @media screen and (max-width: 768px) {
+    .title {
+        font-size: 2.25rem;
+    }
+
+    .description {
+        font-size: 1.1rem;
+    }
+
+    .primary-btn, .secondary-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    }
