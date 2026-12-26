@@ -23,14 +23,14 @@ const teamMembers = [
     image: "/Obed.jpg",
   },
   {
-    name: "Patrick Quaye",
-    title: "HD. of Business Development",
-    image: "/Patrick.jpeg.jpg",
-  },
-  {
     name: "Emmanuel Obeng ",
     title: "HD. of Finance ",
     image: "/Emma.jpg",
+  },
+  {
+    name: "Patrick Quaye",
+    title: "HD. of Business Development",
+    image: "/Patrick.jpeg.jpg",
   },
   // {
   //   name: "Anita Nimo Gyamera",
