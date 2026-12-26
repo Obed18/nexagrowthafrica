@@ -12,11 +12,13 @@ import Accelerator from "./pages/Accelerator";
 import Elevate from "./pages/Elevate";
 import Footer from "./components/Footer";
 import BlogPostPage from "./components/BlogPostPage"; // Adjust path if needed
+import SEO from "./components/SEO";
 
 const App = () => {
   return (
     <Router>
       <ScrollToTop />
+      <SEO />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
